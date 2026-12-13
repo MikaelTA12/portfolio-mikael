@@ -57,8 +57,8 @@ footer{text-align:center;color:#64748b;padding:20px;font-size:14px}
   <section>
 <h2>Contact</h2>
 <p style="margin-bottom:12px">Tertarik kerja sama? Hubungi saya:</p>
-<p>📧 Email: <a href="mailto:mikaeltigana@gmail.com" style="color:#38bdf8">mikaeltigana@gmail.com</a></p>
-<p>💬 WhatsApp: <a href="https://wa.me/62895359973561" style="color:#38bdf8">0895-3599-73561</a></p>
+<p> Email: <a href="mailto:mikaeltigana@gmail.com" style="color:#38bdf8">mikaeltigana@gmail.com</a></p>
+<p> WhatsApp: <a href="https://wa.me/62895359973561" style="color:#38bdf8">0895-3599-73561</a></p>
   </section>
 
 <footer>&copy; 2026 <?= $name ?> - Dibuat dengan CodeIgniter 4 dari HP</footer>
