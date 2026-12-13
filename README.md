@@ -1,18 +1,28 @@
-# Portfolio - Mikael Tigana Agus
+# Portfolio Backend - REST API Data Barang
 
-**Junior Backend Developer**
+Junior Backend Developer - Mikael Tigana Agus
 
-Portfolio web dinamis dibuat dengan CodeIgniter 4 dari HP.
+## Tech Stack
+- PHP - CodeIgniter 4 - MVC - OOP
+- RESTful API - JSON
 
-## Tentang Saya
-Lulusan yang fokus di Backend Development dengan PHP. Memahami OOP, MVC, dan RESTful API. Terbiasa membangun aplikasi web dengan CodeIgniter 4 dan MySQL, serta menggunakan Git.
+## API Endpoints
+- GET /api/barang - Lihat semua barang
+- GET /api/barang/{id} - Lihat 1 barang
+- POST /api/barang - Tambah barang
+- PUT /api/barang/{id} - Update barang
+- DELETE /api/barang/{id} - Hapus barang
 
-## Skills
-PHP, CodeIgniter 4, OOP, MVC, RESTful API, MySQL, Git & GitHub, JavaScript, HTML & CSS
+## Contoh Response
+{
+  "status": true,
+  "message": "Data barang berhasil diambil",
+  "data": [
+    {"id": 1, "nama": "Laptop ASUS", "harga": 8500000, "stok": 10}
+  ]
+}
 
-## Projects
-1. **RESTful API - Data Barang** - PHP, CodeIgniter 4, MySQL, REST API
-2. **CRUD & Login System** - PHP, CodeIgniter 4, MySQL, OOP
-3. **Portfolio Web** - PHP, CodeIgniter 4, Git
-
-## Cara Jalanin
+## Contact
+- GitHub: github.com/MikaelTA12
+- Email: mikaeltiganaagus@gmail.com
+- Lokasi: Tangerang, Indonesia
