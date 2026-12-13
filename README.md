@@ -22,7 +22,7 @@ Lulusan SMK Jurusan TKJ yang fokus ke Backend Development. Terbiasa bangun aplik
 - DELETE /api/barang/{id} - Hapus barang
 
 ### Contoh Response
-{"status": true, "message": "Data barang berhasil diambil", "data": [{"id": 1, "nama": "Laptop ASUS", "harga": 8500000, "stok": 10}]}
+{"status": true, "message": "Data barang berhasil diambil", "data": [{"id": 1, "nama": "Oli Yamalube", "harga": 45000, "stok": 20}]}
 
 ## Contact
 - GitHub: github.com/MikaelTA12
