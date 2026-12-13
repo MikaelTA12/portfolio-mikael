@@ -9,10 +9,12 @@ class Barang extends ResourceController
 
     // Data contoh - nanti ganti ke MySQL, strukturnya udah sama
     private $barang = [
-        ['id' => 1, 'nama' => 'Laptop ASUS', 'harga' => 8500000, 'stok' => 10],
-        ['id' => 2, 'nama' => 'Mouse Logitech', 'harga' => 250000, 'stok' => 50],
-        ['id' => 3, 'nama' => 'Keyboard Mechanical', 'harga' => 750000, 'stok' => 25],
-    ];
+    ['id' => 1, 'nama' => 'Oli Yamalube', 'harga' => 45000, 'stok' => 20],
+    ['id' => 2, 'nama' => 'Kampas Rem', 'harga' => 60000, 'stok' => 15],
+    ['id' => 3, 'nama' => 'Ban Belakang', 'harga' => 180000, 'stok' => 8],
+    ['id' => 4, 'nama' => 'Rantai Kit', 'harga' => 150000, 'stok' => 10],
+    ['id' => 5, 'nama' => 'Busi', 'harga' => 25000, 'stok' => 30],
+];
 
     // GET /api/barang - Ambil semua barang
     public function index()
